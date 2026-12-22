@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кузнєцов Владислав Юрійович, ІС-44, ЛР-8, Варіант 26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="home">
+        <div class="container header-row">
+            <a href="#home" class="logo">FrontConf</a>
+
+            <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+
+            <nav class="nav" id="nav">
+                <a href="#home" class="active">Головна</a>
+                <a href="#about">Про нас</a>
+                <a href="#speakers">Спікери</a>
+                <a href="#schedule">Розклад</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+
+            <a href="#contacts" class="btn btn-ticket">Квиток</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-row">
+                <div class="hero-text">
+                    <p class="hero-date">3–7 травня 2027, Київ</p>
+                    <h1>Зміни підхід<br>до фронтенду</h1>
+                    <a href="#contacts" class="btn">Купити квиток</a>
+                </div>
+                <img src="img/hero-man.png" alt="Ведучий конференції" class="hero-man">
+            </div>
+        </section>
+
+        <section class="counter">
+            <div class="container counter-row">
+                <div>
+                    <p>Дата конференції</p>
+                    <h2>Рахуємо секунди<br>до початку</h2>
+                </div>
+                <div class="timer">
+                    <div><b id="days">00</b><span>Днів</span></div>
+                    <div><b id="hours">00</b><span>Год</span></div>
+                    <div><b id="minutes">00</b><span>Хв</span></div>
+                    <div><b id="seconds">00</b><span>Сек</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about container" id="about">
+            <img src="img/about.jpg" alt="Учасниця конференції">
+            <div>
+                <h2>Про конференцію</h2>
+                <p>
+                    П'ять днів про верстку, JavaScript і роботу в команді. Доповіді короткі,
+                    після кожної є час на питання. Говоримо про те, з чим стикаємося на роботі
+                    щодня: старий код, макети, дедлайни і замовники. Підійде і студентам,
+                    і тим, хто вже працює.
+                </p>
+                <ul>
+                    <li>16 доповідей за п'ять днів</li>
+                    <li>10 спікерів</li>
+                    <li>Дві зали</li>
+                    <li>Записи для всіх учасників</li>
+                </ul>
+                <a href="#schedule" class="more">Дивитися розклад</a>
+            </div>
+        </section>
+
+        <section id="speakers">
+            <div class="title">
+                <h2>Хто виступає</h2>
+                <p>Десять людей, які щодня пишуть фронтенд</p>
+            </div>
+            <div class="speakers">
+            <figure class="speaker">
+                <img src="img/speaker-1.jpg" alt="Андрій Мельник">
+                <figcaption>Андрій Мельник</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-2.jpg" alt="Олена Савчук">
+                <figcaption>Олена Савчук</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-3.jpg" alt="Максим Ткач">
+                <figcaption>Максим Ткач</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-4.jpg" alt="Ірина Бондар">
+                <figcaption>Ірина Бондар</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-5.jpg" alt="Денис Лі">
+                <figcaption>Денис Лі</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-6.jpg" alt="Марта Кравець">
+                <figcaption>Марта Кравець</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-7.jpg" alt="Роман Гнатюк">
+                <figcaption>Роман Гнатюк</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-8.jpg" alt="Юлія Коваль">
+                <figcaption>Юлія Коваль</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-9.jpg" alt="Павло Руденко">
+                <figcaption>Павло Руденко</figcaption>
+            </figure>
+            <figure class="speaker">
+                <img src="img/speaker-10.jpg" alt="Аліна Кім">
+                <figcaption>Аліна Кім</figcaption>
+            </figure>
+            </div>
+        </section>
+
+        <section class="schedule container" id="schedule">
+            <div class="title">
+                <h2>Розклад</h2>
+                <p>Оберіть день, щоб подивитися доповіді</p>
+            </div>
+
+            <div class="tabs">
+                <button type="button" class="tab active" data-day="1">
+                    <b>День 1</b>
+                    <span>3 травня 2027</span>
+                </button>
+                <button type="button" class="tab" data-day="2">
+                    <b>День 2</b>
+                    <span>4 травня 2027</span>
+                </button>
+                <button type="button" class="tab" data-day="3">
+                    <b>День 3</b>
+                    <span>5 травня 2027</span>
+                </button>
+                <button type="button" class="tab" data-day="4">
+                    <b>День 4</b>
+                    <span>6 травня 2027</span>
+                </button>
+                <button type="button" class="tab" data-day="5">
+                    <b>День 5</b>
+                    <span>7 травня 2027</span>
+                </button>
+            </div>
+
+            <div class="day" id="day-1">
+                <article class="event">
+                    <img src="img/speaker-1.jpg" alt="Андрій Мельник">
+                    <div class="event-info">
+                        <h3>Як говорити з важким замовником</h3>
+                        <p>
+                            <span class="icon icon-user">Андрій Мельник</span>
+                            <span class="icon icon-mail">melnyk@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">09:00 – 10:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-2.jpg" alt="Олена Савчук">
+                    <div class="event-info">
+                        <h3>Дизайн-система для маленької команди</h3>
+                        <p>
+                            <span class="icon icon-user">Олена Савчук</span>
+                            <span class="icon icon-mail">savchuk@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">11:00 – 12:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-3.jpg" alt="Максим Ткач">
+                    <div class="event-info">
+                        <h3>CSS Grid на реальних макетах</h3>
+                        <p>
+                            <span class="icon icon-user">Максим Ткач</span>
+                            <span class="icon icon-mail">tkach@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">13:30 – 15:00</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-8.jpg" alt="Юлія Коваль">
+                    <div class="event-info">
+                        <h3>Доступність: з чого почати</h3>
+                        <p>
+                            <span class="icon icon-user">Юлія Коваль</span>
+                            <span class="icon icon-mail">koval@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">15:30 – 17:00</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="day" id="day-2" hidden>
+                <article class="event">
+                    <img src="img/speaker-4.jpg" alt="Ірина Бондар">
+                    <div class="event-info">
+                        <h3>React без зайвих рендерів</h3>
+                        <p>
+                            <span class="icon icon-user">Ірина Бондар</span>
+                            <span class="icon icon-mail">bondar@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">09:00 – 10:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-5.jpg" alt="Денис Лі">
+                    <div class="event-info">
+                        <h3>TypeScript у старому проєкті</h3>
+                        <p>
+                            <span class="icon icon-user">Денис Лі</span>
+                            <span class="icon icon-mail">lee@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">11:00 – 12:30</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-6.jpg" alt="Марта Кравець">
+                    <div class="event-info">
+                        <h3>Тести, які не хочеться видалити</h3>
+                        <p>
+                            <span class="icon icon-user">Марта Кравець</span>
+                            <span class="icon icon-mail">kravets@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">13:30 – 15:00</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="day" id="day-3" hidden>
+                <article class="event">
+                    <img src="img/speaker-7.jpg" alt="Роман Гнатюк">
+                    <div class="event-info">
+                        <h3>Швидкий сайт на повільному телефоні</h3>
+                        <p>
+                            <span class="icon icon-user">Роман Гнатюк</span>
+                            <span class="icon icon-mail">hnatiuk@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">09:00 – 10:30</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-9.jpg" alt="Павло Руденко">
+                    <div class="event-info">
+                        <h3>Що всередині браузера</h3>
+                        <p>
+                            <span class="icon icon-user">Павло Руденко</span>
+                            <span class="icon icon-mail">rudenko@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">11:00 – 12:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-10.jpg" alt="Аліна Кім">
+                    <div class="event-info">
+                        <h3>Анімації без бібліотек</h3>
+                        <p>
+                            <span class="icon icon-user">Аліна Кім</span>
+                            <span class="icon icon-mail">kim@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">13:30 – 15:00</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="day" id="day-4" hidden>
+                <article class="event">
+                    <img src="img/speaker-1.jpg" alt="Андрій Мельник">
+                    <div class="event-info">
+                        <h3>Код-рев'ю без сварок</h3>
+                        <p>
+                            <span class="icon icon-user">Андрій Мельник</span>
+                            <span class="icon icon-mail">melnyk@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">09:00 – 10:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-4.jpg" alt="Ірина Бондар">
+                    <div class="event-info">
+                        <h3>Форми, які легко заповнити</h3>
+                        <p>
+                            <span class="icon icon-user">Ірина Бондар</span>
+                            <span class="icon icon-mail">bondar@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">11:00 – 12:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-5.jpg" alt="Денис Лі">
+                    <div class="event-info">
+                        <h3>Node.js для фронтендера</h3>
+                        <p>
+                            <span class="icon icon-user">Денис Лі</span>
+                            <span class="icon icon-mail">lee@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">13:30 – 15:00</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="day" id="day-5" hidden>
+                <article class="event">
+                    <img src="img/speaker-2.jpg" alt="Олена Савчук">
+                    <div class="event-info">
+                        <h3>Портфоліо, яке читають</h3>
+                        <p>
+                            <span class="icon icon-user">Олена Савчук</span>
+                            <span class="icon icon-mail">savchuk@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">09:00 – 10:30</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-3.jpg" alt="Максим Ткач">
+                    <div class="event-info">
+                        <h3>Перша робота в IT</h3>
+                        <p>
+                            <span class="icon icon-user">Максим Ткач</span>
+                            <span class="icon icon-mail">tkach@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">11:00 – 12:30</p>
+                        <p class="icon icon-place">Зала 2, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+                <article class="event">
+                    <img src="img/speaker-8.jpg" alt="Юлія Коваль">
+                    <div class="event-info">
+                        <h3>Питання і відповіді</h3>
+                        <p>
+                            <span class="icon icon-user">Юлія Коваль</span>
+                            <span class="icon icon-mail">koval@example.com</span>
+                        </p>
+                    </div>
+                    <div class="event-place">
+                        <p class="icon icon-clock">13:30 – 15:00</p>
+                        <p class="icon icon-place">Зала 1, вул. Прикладна, 5</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-row">
+            <p>FrontConf, вул. Прикладна, 5, Київ<br>info@example.com</p>
+            <p>Кузнєцов В.Ю., ІС-44, 3 курс<br>Лабораторна робота №8, варіант 26</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
