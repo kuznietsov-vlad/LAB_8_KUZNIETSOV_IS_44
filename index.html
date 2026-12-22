@@ -22,7 +22,7 @@
                 <a href="#contacts">Контакти</a>
             </nav>
 
-            <a href="#contacts" class="btn btn-ticket">Квиток</a>
+            <button type="button" class="btn btn-ticket js-buy">Квиток</button>
         </div>
     </header>
 
@@ -32,7 +32,7 @@
                 <div class="hero-text">
                     <p class="hero-date">3–7 травня 2027, Київ</p>
                     <h1>Зміни підхід<br>до фронтенду</h1>
-                    <a href="#contacts" class="btn">Купити квиток</a>
+                    <button type="button" class="btn js-buy">Купити квиток</button>
                 </div>
                 <img src="img/hero-man.png" alt="Ведучий конференції" class="hero-man">
             </div>
@@ -398,6 +398,36 @@
             <p>Кузнєцов В.Ю., ІС-44, 3 курс<br>Лабораторна робота №8, варіант 26</p>
         </div>
     </footer>
+
+    <dialog class="modal" id="ticket-modal" aria-labelledby="modal-title">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Закрити">&times;</button>
+
+        <form id="ticket-form">
+            <h2 id="modal-title">Купити квиток</h2>
+
+            <label for="name">Ім'я та прізвище</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+
+            <label for="email">Пошта</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+
+            <label for="type">Квиток</label>
+            <select id="type" name="type">
+                <option>На всі 5 днів</option>
+                <option>На один день</option>
+                <option>Студентський</option>
+            </select>
+
+            <button type="submit" class="btn">Придбати</button>
+            <p class="modal-note">Сайт навчальний, гроші не списуються.</p>
+        </form>
+
+        <div class="modal-done" id="ticket-done" role="status" hidden>
+            <h2>Квиток успішно придбано</h2>
+            <p id="ticket-text"></p>
+            <button type="button" class="btn" id="done-btn">Добре</button>
+        </div>
+    </dialog>
 
     <script src="script.js"></script>
 </body>

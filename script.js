@@ -43,3 +43,30 @@ tabs.forEach((tab) => {
         });
     });
 });
+
+// Купівля квитка. Це заглушка, дані нікуди не відправляються
+const modal = document.getElementById("ticket-modal");
+const ticketForm = document.getElementById("ticket-form");
+const ticketDone = document.getElementById("ticket-done");
+
+document.querySelectorAll(".js-buy").forEach((button) => {
+    button.addEventListener("click", () => {
+        ticketForm.reset();
+        ticketForm.hidden = false;
+        ticketDone.hidden = true;
+        modal.showModal();
+    });
+});
+
+ticketForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const { name, type } = Object.fromEntries(new FormData(ticketForm));
+    document.getElementById("ticket-text").textContent = `${name.trim()}, ваш квиток: ${type.toLowerCase()}.`;
+
+    ticketForm.hidden = true;
+    ticketDone.hidden = false;
+});
+
+document.getElementById("modal-close").addEventListener("click", () => modal.close());
+document.getElementById("done-btn").addEventListener("click", () => modal.close());
