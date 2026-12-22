@@ -12,6 +12,30 @@ nav.addEventListener("click", () => {
     menuBtn.setAttribute("aria-expanded", false);
 });
 
+// Підкреслення пункту меню, до якого доскролили
+const links = document.querySelectorAll(".nav a");
+
+function updateMenu() {
+    const atBottom = window.innerHeight + window.scrollY >= document.body.scrollHeight - 2;
+    let current = links[0];
+
+    links.forEach((link) => {
+        const section = document.querySelector(link.hash);
+        if (section.getBoundingClientRect().top <= 160) {
+            current = link;
+        }
+    });
+
+    if (atBottom) {
+        current = links[links.length - 1];
+    }
+
+    links.forEach((link) => link.classList.toggle("active", link === current));
+}
+
+window.addEventListener("scroll", updateMenu);
+updateMenu();
+
 // Відлік до початку, 9:00 за Києвом
 const START = new Date("2027-05-03T09:00:00+03:00");
 
